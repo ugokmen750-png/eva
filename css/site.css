@@ -54,13 +54,15 @@ main:focus{outline:none}
 
 html{--ak:var(--z);--aky:#fff;--hy:var(--mur);--ry:#fff}
 .gizli{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.elogo{display:block;aspect-ratio:668/322;background:currentColor;-webkit-mask:url(../logo/eva-kisa.webp) center/contain no-repeat;mask:url(../logo/eva-kisa.webp) center/contain no-repeat}
+.elogo{display:block;aspect-ratio:344/100;background:url(../logo/eva-beyaz.svg) center/contain no-repeat}
+.igne .elogo{background-image:url(../logo/eva-lacivert.svg)}
+.sekme .elogo{background-image:url(../logo/eva-kucuk-lacivert.svg)}.sekme:hover .elogo,.sekme[aria-current] .elogo{background-image:url(../logo/eva-kucuk-beyaz.svg)}
 
 /* üst hap */
 .ust{position:sticky;top:0;z-index:40;padding:10px var(--kenar) 0;pointer-events:none}
 .ust__hap{pointer-events:auto;display:flex;align-items:center;gap:28px;height:70px;padding:0 9px 0 24px;border-radius:99px;background:#fff;color:var(--hy);transition:box-shadow .4s}
 .kaydi .ust__hap{box-shadow:0 14px 40px -18px rgb(5 14 36/.4)}
-.ust__logo{margin-right:auto}.ust__logo img{height:56px;width:auto}
+.ust__logo{margin-right:auto}.ust__logo img{height:37px;width:auto}
 .ust__evluce{display:flex;align-items:center;gap:9px;min-height:44px;text-decoration:none;font-weight:600;color:var(--mur2)}
 .ust__evluce svg{width:88px;height:auto;color:#0C2A63}
 .ust__tel{display:flex;align-items:center;min-height:44px;font-weight:700;text-decoration:none;font-variant-numeric:tabular-nums}
@@ -79,7 +81,7 @@ html{--ak:var(--z);--aky:#fff;--hy:var(--mur);--ry:#fff}
 .sekme:not([aria-current]){margin-bottom:6px;border-radius:18px}
 .sekme:not([aria-current]):hover{height:58px}
 .sekme{font:600 1.22rem/1 Barlow,sans-serif}
-.sekme .elogo{height:32px}
+.sekme .elogo{height:22px}
 
 .sahne{--b:var(--v);--bt:var(--vu);--mur2:var(--s);position:relative;color:var(--y);background:radial-gradient(90% 75% at 50% 62%,var(--i),transparent 72%) var(--z);border-radius:var(--kose);overflow:hidden;isolation:isolate}
 main>.sahne{margin:0 var(--kenar)}
@@ -171,7 +173,7 @@ main>.sahne{margin:0 var(--kenar)}
 .ada{fill:#fff}.blok{fill:var(--turuncu)}
 .igne{position:absolute;left:59.4%;top:41.5%;translate:-50% -100%;padding:12px 18px;border-radius:18px;background:#fff;color:var(--z)}
 .igne::after{content:"";position:absolute;left:50%;bottom:-7px;width:16px;height:16px;background:#fff;translate:-50% 0;rotate:45deg;border-radius:3px}
-.igne .elogo{height:36px}
+.igne .elogo{height:30px}
 .konum__yazi{position:absolute;z-index:2;inset:auto auto 0 0;width:min(560px,46%);padding:var(--ic)}
 .sahne--konum::before{content:"";position:absolute;z-index:1;inset:0;pointer-events:none;background:linear-gradient(78deg,var(--z) 14%,transparent 52%)}
 .konum__yazi p{margin-top:16px;font-size:1.15rem}.konum__yazi h1{font-size:clamp(2.6rem,4.4vw,4.6rem)}
@@ -260,7 +262,7 @@ dd{margin:0;color:var(--mur2)}
 .pano--evluce{color:#fff;background:radial-gradient(80% 70% at 50% 40%,var(--i),transparent) var(--z);flex-direction:column}
 .pano--foto{color:#fff}.pano__yazi{z-index:2}
 .alt__not{grid-column:1/4;color:var(--s);font-size:.95rem;max-width:62em}.algow-credit{font-size:.95rem}
-.alt__logo .elogo{height:92px}.alt__logo p{margin-top:14px;color:var(--s)}.alt__ic>div p{color:var(--s);margin-bottom:6px}
+.alt__logo .elogo{height:60px}.alt__logo p{margin-top:14px;color:var(--s)}.alt__ic>div p{color:var(--s);margin-bottom:6px}
 
 .detay__yazi>span{margin-top:6px}
 .satir-mask{padding-bottom:.16em;margin-bottom:-.16em}
@@ -276,7 +278,7 @@ dd{margin:0;color:var(--mur2)}
 .seritli .serit{visibility:visible;animation:kalk 0s 5s forwards}
 @keyframes kalk{to{visibility:hidden}}
 .giris{position:fixed;inset:0;z-index:90;display:grid;place-items:center;background:var(--z);color:#fff;cursor:pointer}
-.giris .elogo{height:min(26svh,30vw)}
+.giris .elogo{height:min(20svh,19vw)}
 .giris button{position:absolute;right:26px;bottom:22px;min-height:44px;padding:0 20px;font-weight:700;border-radius:99px;box-shadow:inset 0 0 0 2px rgb(255 255 255/.4)}
 .acilista body::before{content:"";position:fixed;inset:0;z-index:89;background:var(--z);animation:kalk 0s 4s forwards}
 
@@ -288,8 +290,8 @@ dd{margin:0;color:var(--mur2)}
   .hikaye{grid-template-columns:1fr 1fr}
 }
 @media(max-width:700px){
-  .ust__hap{height:62px;padding-left:18px;gap:12px}.ust__logo img{height:48px}.ust__tel{padding:0 16px;min-height:46px;border-radius:99px;box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--hy) 30%,transparent)}.ust__tel .tam{display:none}.ust__tel .kisa{display:inline}.ust__dugme{min-height:46px;padding:0 17px}
-  .sekmeler{gap:4px;height:64px}.sekme{font-size:1rem;height:48px;border-radius:14px 14px 0 0}.sekme:hover,.sekme[aria-current]{height:56px}.sekme:not([aria-current]){border-radius:14px}.sekme .elogo{height:23px}
+  .ust__hap{height:62px;padding-left:18px;gap:12px}.ust__logo img{height:30px}.ust__tel{padding:0 16px;min-height:46px;border-radius:99px;box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--hy) 30%,transparent)}.ust__tel .tam{display:none}.ust__tel .kisa{display:inline}.ust__dugme{min-height:46px;padding:0 17px}
+  .sekmeler{gap:4px;height:64px}.sekme{font-size:1rem;height:48px;border-radius:14px 14px 0 0}.sekme:hover,.sekme[aria-current]{height:56px}.sekme:not([aria-current]){border-radius:14px}.sekme .elogo{height:16px}
   .sahne--ana{height:auto;min-height:0;padding-bottom:0}.bina{position:relative;left:50%;width:150%;min-width:0;translate:-50% 0;margin:26px 0 -9%}
   .kapi--0,.kapi--1{grid-column:span 12;min-height:340px}
   .hava__sec{width:100%}.hava__sec button{flex:1;padding:0 6px}
