@@ -89,7 +89,7 @@ main>.sahne{margin:0 var(--kenar)}
 .sahne__yazi>p:not(.eylem){max-width:40em;margin:16px auto 0;font-size:clamp(1.05rem,1.3vw,1.25rem);line-height:1.5;color:var(--s);text-wrap:pretty}
 .sahne__yazi .eylem{justify-content:center;margin-top:20px}
 .sahne--ana{height:calc(100svh - 170px);min-height:600px}
-.bina{position:absolute;left:50%;bottom:0;width:min(96%,calc((100svh - 435px)*2.02));min-width:760px;translate:-50% 13%}
+.bina{position:absolute;left:50%;bottom:0;width:min(96%,calc((100svh - 435px)*2.02));min-width:min(96%,640px);translate:-50% 13%}
 .bina img{width:100%}
 
 /* bölümler */
