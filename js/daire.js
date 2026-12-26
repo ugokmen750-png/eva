@@ -46,13 +46,13 @@ export const ODALAR = [
 ];
 // eşya: tür, x0,y0,x1,y1, yön (sırtın baktığı yer: K üst, G alt, B sol, D sağ), etiket, 1 = sabit (eşyasızken de kalır)
 export const ESYA = [
-  ['kanepe', 8.6, 1.0, 9.5, 3.3, 'D', 'kanepe'], ['koltuk', 7.0, 3.95, 7.85, 4.8, 'G', 'koltuk'], ['sehpa', 7.35, 1.65, 7.95, 2.75, 'K', 'sehpa'], ['tv', 4.47, 2.65, 4.85, 4.45, 'B', 'TV ünitesi'], ['hali', 6.6, 1.1, 8.7, 3.2, 'K', ''],
+  ['kanepe', 8.6, 1.0, 9.5, 3.3, 'D', 'kanepe'], ['koltuk', 7.0, 3.95, 7.85, 4.8, 'G', 'koltuk'], ['sehpa', 7.2, 1.65, 8.2, 2.65, 'K', 'sehpa'], ['tv', 4.47, 2.3, 4.97, 4.74, 'B', 'TV ünitesi'], ['hali', 6.6, 1.1, 8.7, 3.2, 'K', ''],
   ['tezgah', .25, 4.0, .85, 6.81, 'B', 'tezgâh', 1], ['tezgah2', .85, 6.21, 2.9, 6.81, 'G', '', 1], ['buzdolabi', 2.9, 6.13, 3.55, 6.81, 'G', 'buzdolabı', 1], ['masa', 1.2, 4.15, 2.55, 5.0, 'K', 'masa'],
   ['kombi', 3.72, 2.95, 4.15, 3.28, 'G', 'kombi', 1], ['bmasa', .95, .95, 1.65, 1.65, 'K', 'masa'],
   ['yatak', 1.55, 6.98, 3.15, 9.03, 'K', 'çift kişilik yatak'], ['komodin', 1.05, 6.95, 1.5, 7.35, 'K', ''], ['komodin', 3.2, 6.95, 3.65, 7.35, 'K', ''], ['dolap', 3.72, 6.95, 5.4, 7.53, 'K', 'gardırop'],
   ['tekyatak', 1.95, 10.0, 2.9, 12.0, 'K', 'yatak'], ['masa1', 3.2, 9.98, 4.6, 10.58, 'K', 'çalışma masası'], ['dolap', 1.95, 13.3, 3.75, 13.88, 'G', 'gardırop'],
   ['tekyatak', .3, 16.3, 2.3, 17.25, 'B', 'yatak'], ['masa1', 2.2, 14.05, 3.6, 14.65, 'K', 'çalışma masası'], ['dolap', 2.7, 16.7, 4.5, 17.28, 'G', 'gardırop'],
-  ['dus', 8.55, 5.1, 9.53, 6.1, 'D', 'duş', 1], ['klozet', 8.85, 6.75, 9.53, 7.15, 'D', 'klozet', 1], ['lavabo', 7.3, 5.1, 8.2, 5.58, 'K', 'lavabo', 1],
+  ['kitaplik', 0.32, 14.04, 1.4, 14.42, 'K', 'kitaplık'], ['dus', 8.55, 5.1, 9.53, 6.1, 'D', 'duş', 1], ['klozet', 8.85, 6.75, 9.53, 7.15, 'D', 'klozet', 1], ['lavabo', 7.3, 5.1, 8.2, 5.58, 'K', 'lavabo', 1],
   ['lavabo', 7.35, 9.02, 8.2, 9.48, 'G', 'lavabo', 1], ['hela', 8.75, 8.7, 9.25, 9.3, 'G', 'hela taşı', 1],
   ['raf', 9.15, 9.65, 9.53, 11.17, 'D', 'raflar', 1], ['gomme', 4.96, 15.22, 5.52, 17.28, 'B', 'gömme dolap', 1],
 ];
