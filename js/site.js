@@ -92,9 +92,9 @@ window.EVA={"wa":"905354305730","sayfa":{"index.html":["Eva","#07424F"],"dairele
   function basla() {
     if (az) return;
     gsap.from("[data-gir]", { y: 34, opacity: 0, duration: 0.8, ease: "power3.out", stagger: 0.07, clearProps: "transform,opacity" });
-    if ($("[data-bina] img")) {
-      gsap.from("[data-bina] img", { yPercent: 22, opacity: 0, duration: 1.3, ease: "power3.out" });
-      gsap.to("[data-bina]", { yPercent: 7, ease: "none", scrollTrigger: { trigger: ".sahne--ana", start: "top top", end: "bottom top", scrub: true } });
+    if ($("[data-cekim] img")) {
+      gsap.from("[data-cekim]", { clipPath: "inset(0 0 0 100%)", duration: 1.1, ease: "power3.inOut", clearProps: "clipPath" });
+      gsap.fromTo("[data-cekim] img", { scale: 1.08 }, { scale: 1, ease: "none", scrollTrigger: { trigger: ".sahne--ana", start: "top top", end: "bottom top", scrub: true } });
     }
     if ($(".oda")) gsap.from(".oda", { yPercent: 40, opacity: 0, duration: 0.9, ease: "power3.out", stagger: 0.06, delay: 0.15, clearProps: "transform,opacity" });
     if ($(".igne")) { gsap.from(".harita g:first-child path", { opacity: 0, duration: 1.2, stagger: 0.15 }); gsap.from(".igne", { y: -60, opacity: 0, duration: 0.8, delay: 0.5, ease: "bounce.out", clearProps: "transform,opacity" }); }
